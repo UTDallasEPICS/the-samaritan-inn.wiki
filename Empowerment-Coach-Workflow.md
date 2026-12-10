@@ -1,33 +1,34 @@
 [← Back to Home](Home)
 
 # Empowerment Coach Workflow
-An Empowerment Coach is a Samaritan Inn staff member who meets with residents and reviews their requests. In the code and database this role is called `caseworker`.
+Empowerment Coaches are Samaritan Inn staff. Their workflows center on being bookable by residents, reviewing residents' requests, and sharing announcements.
 
-## Getting access
-1. An Admin gives the person the Empowerment Coach role on `/admin-users` (see [Admin Workflow](Admin-Workflow)).
-2. The coach logs in at `/auth/login`.
+## Account setup
+Admin gives a staff member the Empowerment Coach role → coach logs in.
 
-## Workflows
+## Keeping their coach profile current
+Coach enters their booking link, availability and phone number → residents see this when choosing a coach to meet with. The coach also adds their Salesforce username, so the requests they approve are recorded under their name in Salesforce.
 
-### Set up their coach profile
-1. The coach opens `/profile` (or `/appointments`, which they see as "My Information").
-2. They enter or update their Microsoft Bookings link, availability and phone number. Residents see this on the coach directory (`/empowerment-coaches`).
-3. They enter their Salesforce username, so work schedules they approve show up in Salesforce under their name.
+**Pages involved:** Profile
 
-### Review residents' requests
-1. The coach opens the review queue at `/admin-forms`. (If they open **Pass**, they are sent here automatically.)
-2. They see pass, extended-curfew and work-schedule requests, including which coach each one is assigned to.
-3. They open a pending request (`/admin-forms/sorted-forms/pending-forms`) and choose **Approved** or **Denied**.
-4. When a work schedule is approved, it is sent to Salesforce. If that fails, the coach can retry the sync from the same request.
-5. Decided requests can be looked up later on `/admin-forms/sorted-forms/past-forms`.
+## Reviewing residents' requests
+Resident submits a request → it appears in the staff review queue as pending → coach opens it and approves or denies it → resident sees the decision. Past decisions stay available for reference.
 
-### Post announcements
-1. The coach opens `/announcements`.
-2. They create, edit or delete announcements for residents.
+**Pages involved:** Pass Forms (staff review page), Pending Forms, Past Forms
 
-### Everything a resident can do
-Coaches can also use the resident features: classes, resources and their own appointments (see [Resident Workflow](Resident-Workflow)).
+## Reassigning a work schedule
+A work schedule is assigned to a coach who should not handle it (for example, one who has left) → a staff member reassigns it to another coach → that coach reviews it.
 
-## TODO
-- Coaches currently see **every** resident's requests, not only the ones assigned to them. Decide with the client whether that should change.
-- Not built yet: a staff view of all residents' appointments, resident profile pages, and editing a request after it has been submitted.
+**Pages involved:** Pass Forms
+
+## Sending approved work schedules to Salesforce
+Coach approves a work schedule → it is sent to Salesforce automatically. If sending fails, the coach can retry from the approved work schedule.
+
+**Pages involved:** Pass Forms
+
+## Posting announcements
+Coach creates, edits or removes an announcement → residents see it on the Announcements page.
+
+**Pages involved:** Announcements
+
+Coaches can also use the everyday resident pages, such as Classes and Resources (see [Resident Workflow](Resident-Workflow)).

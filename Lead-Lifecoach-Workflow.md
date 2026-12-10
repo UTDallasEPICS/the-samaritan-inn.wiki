@@ -1,19 +1,34 @@
 [← Back to Home](Home)
 
 # Lead Lifecoach Workflow
-A Lead Lifecoach is a senior Empowerment Coach who oversees the other coaches.
+Lead Lifecoaches are Samaritan Inn staff. Their workflows center on reviewing residents' requests across all coaches, keeping work schedules with the right coach, and sharing announcements.
 
-## Getting access
-1. An Admin gives the person the Lead Lifecoach role on `/admin-users` (see [Admin Workflow](Admin-Workflow)).
-2. They log in at `/auth/login`.
+## Account setup
+Admin gives a staff member the Lead Lifecoach role → Lead Lifecoach logs in.
 
-## Workflows
+## Keeping their coach profile current
+Lead Lifecoach enters their booking link, availability and phone number → residents see this when choosing a coach to meet with. They also add their Salesforce username, so the requests they approve are recorded under their name in Salesforce.
 
-### Everything an Empowerment Coach does
-A Lead Lifecoach has every Empowerment Coach permission: setting up their coach profile, reviewing and approving or denying requests, and posting announcements. See [Empowerment Coach Workflow](Empowerment-Coach-Workflow) for the steps.
+**Pages involved:** Profile
 
-### Oversee requests assigned to every coach
-TODO: The code defines a permission for this (`VIEW_ALL_CASEWORKER_REQUESTS` in `src/lib/permissions.ts`), but no page uses it yet. Right now a Lead Lifecoach sees the same request queue as any coach. Work out with the client what this role should be able to see or do that a regular coach can't, then build it and document the steps here.
+## Reviewing residents' requests
+Resident submits a request → it appears in the staff review queue as pending, along with the coach it is assigned to → Lead Lifecoach opens it and approves or denies it → resident sees the decision. Past decisions stay available for reference.
 
-## TODO
-- Define and build the Lead Lifecoach-only features (see above).
+**Pages involved:** Pass Forms (staff review page), Pending Forms, Past Forms
+
+## Reassigning a work schedule
+A work schedule is assigned to a coach who should not handle it → Lead Lifecoach reassigns it to another coach → that coach reviews it.
+
+**Pages involved:** Pass Forms
+
+## Sending approved work schedules to Salesforce
+Lead Lifecoach approves a work schedule → it is sent to Salesforce automatically. If sending fails, they can retry from the approved work schedule.
+
+**Pages involved:** Pass Forms
+
+## Posting announcements
+Lead Lifecoach creates, edits or removes an announcement → residents see it on the Announcements page.
+
+**Pages involved:** Announcements
+
+Lead Lifecoaches can also use the everyday resident pages, such as Classes and Resources (see [Resident Workflow](Resident-Workflow)).

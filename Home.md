@@ -8,7 +8,7 @@ The app has four types of users. Each one has its own workflow page:
 
 | User | What they do in the app |
 |---|---|
-| [Resident](Resident-Workflow) | Books appointments with an Empowerment Coach, submits pass, extended-curfew and work-schedule requests, and views announcements, classes and resources. |
-| [Empowerment Coach](Empowerment-Coach-Workflow) | Keeps their coach profile (booking link, availability, phone) up to date, reviews and approves or denies residents' requests, and posts announcements. Called `caseworker` in the code. |
-| [Lead Lifecoach](Lead-Lifecoach-Workflow) | Does everything an Empowerment Coach does. Is meant to also oversee requests assigned to every coach (not built yet). |
-| [Admin](Admin-Workflow) | Creates resident accounts, changes user roles, manages coaches, announcements and the Classes link, and reviews all requests. |
+| [Resident](Resident-Workflow) | Books meetings with an Empowerment Coach, asks for passes and curfew extensions, shares their work schedule, and keeps up with announcements, classes and resources. |
+| [Empowerment Coach](Empowerment-Coach-Workflow) | Meets with residents, approves or denies their requests, and posts announcements. |
+| [Lead Lifecoach](Lead-Lifecoach-Workflow) | Reviews residents' requests across all coaches, reassigns work schedules to other coaches, and posts announcements. |
+| [Admin](Admin-Workflow) | Sets up accounts for residents and staff, manages coaches, announcements and classes, and can review requests. |
