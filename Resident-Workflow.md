@@ -12,7 +12,7 @@ The resident reads staff announcements, browses shelter resources, signs up for 
 **Pages involved:** Home, Announcements, Resources, Classes
 
 ## Booking a meeting with an Empowerment Coach
-Resident chooses a coach → picks an open time → meeting is booked on the coach's calendar → meeting appears in the resident's upcoming appointments, where it can be cancelled.
+Resident chooses a coach → books a time, either through the coach's Microsoft Bookings link or by picking an open time in the app → meeting is booked on the coach's calendar.
 
 **Pages involved:** Appointments
 

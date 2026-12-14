@@ -1,7 +1,7 @@
 [← Back to Home](Home)
 
 # Empowerment Coach Workflow
-Empowerment Coaches are Samaritan Inn staff. Their workflows center on being bookable by residents, reviewing residents' requests, and sharing announcements.
+Empowerment Coaches are Samaritan Inn staff. Their workflows center on being bookable by residents, reviewing the requests assigned to them, and sharing announcements.
 
 ## Account setup
 Admin gives a staff member the Empowerment Coach role → coach logs in.
@@ -12,7 +12,7 @@ Coach enters their booking link, availability and phone number → residents see
 **Pages involved:** Profile
 
 ## Reviewing residents' requests
-Resident submits a request → it appears in the staff review queue as pending → coach opens it and approves or denies it → resident sees the decision. Past decisions stay available for reference.
+Resident submits a request and chooses a coach → it appears as pending in that coach's review queue (coaches see only the requests assigned to them) → coach opens it and approves or denies it → resident sees the decision. Past decisions stay available for reference.
 
 **Pages involved:** Pass Forms (staff review page), Pending Forms, Past Forms
 

@@ -12,7 +12,7 @@ Lead Lifecoach enters their booking link, availability and phone number → resi
 **Pages involved:** Profile
 
 ## Reviewing residents' requests
-Resident submits a request → it appears in the staff review queue as pending, along with the coach it is assigned to → Lead Lifecoach opens it and approves or denies it → resident sees the decision. Past decisions stay available for reference.
+Resident submits a request to any coach → it appears as pending in the Lead Lifecoach's review queue, along with the coach it is assigned to. Unlike Empowerment Coaches, who see only their own requests, the Lead Lifecoach sees the requests assigned to every coach → Lead Lifecoach opens any of them and approves or denies it → resident sees the decision. Past decisions stay available for reference.
 
 **Pages involved:** Pass Forms (staff review page), Pending Forms, Past Forms
 

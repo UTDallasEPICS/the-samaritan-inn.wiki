@@ -37,7 +37,7 @@ Admin creates, edits or removes announcements, and updates the link residents us
 **Pages involved:** Announcements, Classes
 
 ## Reviewing requests
-Admins review requests and reassign work schedules the same way coaches do (see [Empowerment Coach Workflow](Empowerment-Coach-Workflow)).
+Like a Lead Lifecoach, Admins see the requests assigned to every coach, and review them and reassign work schedules the same way (see [Lead Lifecoach Workflow](Lead-Lifecoach-Workflow)).
 
 **Pages involved:** Pass Forms
 
